@@ -1,0 +1,10 @@
+body {
+    display: grid;
+    background-color: lightpink;
+}
+
+nav {
+    display: flex;
+    background-color: palegoldenrod;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
